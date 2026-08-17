@@ -1,0 +1,29 @@
+import "./Counter.css";
+import React from 'react'
+import {useState} from "react"
+
+function Counter() {
+
+    const [count, setCount] = useState(0)
+
+    function  Increment() {
+        setCount(count+1)
+        // setCount(count+1)
+        // setCount(count+1)    // patch is made of all 
+
+    }
+
+    function Decrement() {
+    setCount(count - 1);
+  }
+
+  return (
+    <div>
+        <p>{count}</p>
+        <button onClick={Increment}>Increment</button>
+       <button onClick={Decrement}>Decrement</button>
+        </div>
+  )
+}
+
+export default Counter
